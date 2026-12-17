@@ -6,7 +6,7 @@ A rent and property tracking dashboard for small landlords.
 
 ## Screenshots
 
-![alt text](doc/land_board_dashboard_screenshot.png)
+![](doc/land_board_dashboard_screenshot.png)
 
 ---
 
